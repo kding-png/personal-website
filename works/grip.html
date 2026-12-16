@@ -23,6 +23,14 @@
 .chart b i{display:block;background:currentColor}
 .case-page .note{font-size:.94rem!important}
 @media(max-width:760px){.pair,.chart{grid-template-columns:1fr;gap:26px}.case-page{padding-top:60px}.case-section{margin-top:72px}.tools img{aspect-ratio:4/3}}
+.traces{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 28px;margin:36px 0 60px}
+.traces a{display:block;color:inherit;text-decoration:none}
+.traces a:hover strong{text-decoration:underline;text-underline-offset:4px}
+.traces img{width:100%;height:auto;display:block}
+.traces strong{display:flex;justify-content:space-between;align-items:center;font-size:1.2rem;font-weight:500;margin-bottom:14px}
+.traces small{font-size:.86rem}
+.traces figcaption{margin-top:12px;opacity:1}
+@media(max-width:850px){.traces{grid-template-columns:1fr;gap:32px}}
 </style>
 </head>
 <body id="top"><div class="homepage-shell page-transition">
@@ -66,7 +74,29 @@
 </section>
 <section class="case-section">
 <p class="case-eyebrow">03 / Reading the signal</p>
-<h2>What happened during those 69 seconds?</h2>
+<h2>What happened during each turn?</h2>
+<p>In the first trial, the two signals track close together for much of the recording. Around 44 seconds, the flexor signal jumps to 5.042 mV. I looked for the same pattern in the other trials. With the black handle, the most prominent positive spike came from the extensors instead.</p>
+<h3>Participant 1 · Original EMG recordings</h3>
+<p class="note">These four plots come directly from our lab report. Blue traces show forearm flexors and red traces show extensors, regardless of handle color. Time runs horizontally in seconds. The vertical scale changes between plots, so check the axis values when comparing peaks.</p>
+<div class="traces">
+<figure class="case-figure">
+<a href="/works/grip-emg-1.png" target="_blank" rel="noopener"><strong>01 / Blue handle <small>Full size ↗</small></strong>
+<img src="/works/grip-emg-1.png" width="1200" height="742" loading="lazy" alt="Screwdriver 1 EMG showing flexor and extensor activity over time"></a>
+<figcaption>The flexor signal rises sharply near 44 s, followed by a dip near 55 s.</figcaption></figure>
+<figure class="case-figure">
+<a href="/works/grip-emg-2.png" target="_blank" rel="noopener"><strong>02 / Green handle <small>Full size ↗</small></strong>
+<img src="/works/grip-emg-2.png" width="1200" height="742" loading="lazy" alt="Screwdriver 2 EMG showing flexor and extensor activity over time"></a>
+<figcaption>The extensor signal peaks near 6 s and dips sharply around 41 s. The flexor trace stays close to zero.</figcaption></figure>
+<figure class="case-figure">
+<a href="/works/grip-emg-3.png" target="_blank" rel="noopener"><strong>03 / Yellow handle <small>Full size ↗</small></strong>
+<img src="/works/grip-emg-3.png" width="1200" height="742" loading="lazy" alt="Screwdriver 3 EMG showing flexor and extensor activity over time"></a>
+<figcaption>Several flexor bursts appear late in the recording, with the largest around 61 s.</figcaption></figure>
+<figure class="case-figure">
+<a href="/works/grip-emg-4.png" target="_blank" rel="noopener"><strong>04 / Black handle <small>Full size ↗</small></strong>
+<img src="/works/grip-emg-4.png" width="1200" height="742" loading="lazy" alt="Screwdriver 4 EMG showing flexor and extensor activity over time"></a>
+<figcaption>The extensor signal reaches 3.862 mV near 29 s. The largest flexor peak comes near the end.</figcaption></figure>
+</div>
+<h3>My trials · Peak activity and completion time</h3>
 <p>My slowest trial had my lowest peak flexor signal, 0.340 mV. My fastest trial, with black, had my highest peak at 0.749 mV. A brief burst of activity told me very little about how long I would spend turning the screw.</p>
 <p>We also looked at the area under the signal over each trial. Several of my values were negative, which can happen when positive and negative portions of a waveform cancel out. I’d want to check the raw recordings and integrate the rectified signals before comparing total muscle activity.</p>
 </section>
