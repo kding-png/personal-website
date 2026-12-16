@@ -10,9 +10,12 @@
 .split p:not(.case-eyebrow),.compare p,.case-page figcaption{line-height:1.6}
 .split p:not(.case-eyebrow){font-size:1.15rem}
 .split .case-intro p.case-deck{font-size:clamp(1.6rem,2.7vw,2.6rem);line-height:1.24}
-.stage{background:#f6d1d3;display:flex;gap:6%;align-items:flex-start;justify-content:center;aspect-ratio:1/1.1;overflow:hidden}
-.stage img{width:40%;margin-top:10%;border-radius:7% / 2.5%;box-shadow:0 16px 36px #591d3e2b}
-.stage img+img{margin-top:26%}
+.stage{position:relative;aspect-ratio:1/1.08;overflow:hidden;background:radial-gradient(ellipse at 54% 60%,#ea77a7,#f7d0d1 75%)}
+.stage .screen{width:55%;position:absolute;top:9%;left:22%;border-radius:9% / 3.2%;outline:5px solid #452c36;box-shadow:0 24px 42px #62223d55;transform:rotate(8deg)}
+.stage .lift{position:absolute;width:65%;aspect-ratio:325/150;overflow:hidden;border-radius:6% / 13%;box-shadow:0 14px 30px #62223d40;left:5%;top:48%;transform:rotate(-6deg)}
+.stage .lift img{position:absolute;width:112.308%;left:-6.154%;top:-192.6667%}
+.stage .lift:last-child{top:68%;left:31%;transform:rotate(4deg)}
+.stage .lift:last-child img{top:-520%;height:auto}
 .stats{grid-template-columns:repeat(2,1fr);margin:36px 0;align-items:start;border-block:1px solid #41423744;padding:32px 0}
 .stats strong{font-size:clamp(2rem,5vw,5rem);font-weight:400;letter-spacing:-.045em;display:block;margin-bottom:12px}
 .stats div{line-height:1.35;font-size:1.12rem}
@@ -43,7 +46,7 @@ figcaption{font-size:1rem;margin-top:16px}
 <p>For an international student planning a trip home, a reminder about a travel signature leaves a few questions open. When should I start? Did I already send the request? Am I waiting for the school, or is the school waiting for me?</p>
 <p>I designed Statusly’s mobile interface to put those answers alongside the deadline.</p>
 </section>
-<div class="stage"><img src="status-46.png" alt="Suggestions and upcoming tasks in Statusly"><img src="status-549.png" alt="Travel signature task expanded into a timeline"></div></div>
+<div class="stage"><img class="screen" src="status-745.png" alt="Statusly’s task dashboard with a pink suggestion above four upcoming tasks"><div class="lift"><img src="status-745.png" alt="Peach travel signature card with eight days left"></div><div class="lift"><img src="status-745.png" alt="Mint passport card with seventy days left"></div></div></div>
 <dl class="case-facts"><div><dt>My role</dt><dd>UI/UX designer<br>Information architecture, wireframes and interface design</dd></div><div><dt>Team</dt><dd>Sissi Zhao · Product management<br>Bella Liu · Branding<br>Junyu Chen · Marketing</dd></div><div><dt>Deliverable</dt><dd>Mobile prototype<br>Milanote and Figma</dd></div></dl>
 <section class="case-section">
 <p class="case-eyebrow">01 / The problem</p>
@@ -79,8 +82,9 @@ figcaption{font-size:1rem;margin-top:16px}
 </div></section>
 <section class="case-section"><p class="case-eyebrow">04 / Visual design</p>
 <h2>Separating urgency from progress</h2>
-<p>The early blue interface used small labels to flag urgent work. In the revised layout, pink draws attention to suggestions. Peach, yellow and mint distinguish the task cards. Each card also pairs a date with a countdown and a percentage, so a student can read time remaining and work completed separately.</p>
-<div class="colors"><span style="background:#ce2988;color:white">Suggestion<br>#CE2988</span><span style="background:#f3d6b8">Travel<br>#F3D6B8</span><span style="background:#ebddab">Tax filing<br>#EBDDAB</span><span style="background:#d2ece6">Passport<br>#D2ECE6</span></div>
+<p>I used four card colors to show how urgently a task needs attention. The palette shifts from warm peach for the most urgent tasks to cool mint for those with more time left. The countdown gives the exact number of days. Pink marks suggestions outside this scale.</p>
+<div class="colors"><span style="background:#f3d6b8">Most urgent<br>#F3D6B8</span><span style="background:#ebddab">High urgency<br>#EBDDAB</span><span style="background:#e7e4b6">Moderate urgency<br>#E7E4B6</span><span style="background:#d2ece6">Least urgent<br>#D2ECE6</span></div>
+<p>In the prototype, travel signature renewal and OPT Prep are both 75% complete. One has 8 days left and the other has 38. Their progress bars are the same length, but the warmer travel card tells the student which one to look at first.</p>
 <div class="split"><div><h3>Inter across the interface</h3>
 <p>I used size and weight to make a long list easier to scan. In the Suggestions panel, a 24 px Inter SemiBold heading introduces the section. An 18 px Bold title names the recommendation, with 13 px Medium text explaining why it appeared.</p>
 <p>The background fades from blush (#F7D0D1) to off-white (#F7F8F6). That leaves the strongest color at the top, where new suggestions appear.</p></div>
