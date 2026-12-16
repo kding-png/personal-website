@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Statusly — Kylinn Ding</title>
+<meta name="description" content="How I designed a mobile task planner for international students, from eight interviews and hand-drawn sketches to a Figma prototype.">
+<link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/styles.css">
+<style>
+.split,.compare,.stats,.colors{display:grid;gap:clamp(18px,4vw,72px);align-items:center;grid-template-columns:1fr 1fr}
+.case-page img{display:block;width:100%;height:auto}
+.split p:not(.case-eyebrow),.compare p,.case-page figcaption{line-height:1.6}
+.split p:not(.case-eyebrow){font-size:1.15rem}
+.split .case-intro p.case-deck{font-size:clamp(1.6rem,2.7vw,2.6rem);line-height:1.24}
+.stage{background:#f6d1d3;display:flex;gap:6%;align-items:flex-start;justify-content:center;aspect-ratio:1/1.1;overflow:hidden}
+.stage img{width:40%;margin-top:10%;border-radius:7% / 2.5%;box-shadow:0 16px 36px #591d3e2b}
+.stage img+img{margin-top:26%}
+.stats{grid-template-columns:repeat(2,1fr);margin:36px 0;align-items:start;border-block:1px solid #41423744;padding:32px 0}
+.stats strong{font-size:clamp(2rem,5vw,5rem);font-weight:400;letter-spacing:-.045em;display:block;margin-bottom:12px}
+.stats div{line-height:1.35;font-size:1.12rem}
+.compare{grid-template-columns:1.4fr 1fr 1fr;align-items:start;margin:44px 0}
+.compare figure{margin:0}
+.compare img{max-height:590px;object-fit:contain;object-position:top}
+figcaption{font-size:1rem;margin-top:16px}
+.demo{background:#f8f4ed;color:#292827;padding:5%;margin-top:36px}
+.demo img{max-width:340px;margin:auto;border-radius:18px;box-shadow:0 14px 38px #4119271a}
+.steps{display:grid;gap:8px;margin:24px 0}
+.steps button{font:inherit;cursor:pointer;background:transparent;border:0;border-bottom:1px solid #29282744;padding:16px 12px;color:inherit;text-align:left}
+.steps button[aria-pressed=true]{color:white;background:#97205f}
+.colors{grid-template-columns:repeat(4,1fr);gap:12px;margin:36px 0}
+.colors span{color:#292827;padding:52px 15px 18px;line-height:1.6}
+.sample{padding:6%;background:linear-gradient(#f7d0d1,#f7f8f6);color:#292827}
+.sample img{max-width:400px;margin:auto}
+.case-page a{color:inherit}
+@media(max-width:760px){.split,.compare{grid-template-columns:1fr}.compare img{max-height:520px}.compare{gap:36px}.colors{grid-template-columns:1fr 1fr}.case-page{padding-top:54px}.case-intro h1{font-size:3.7rem}.demo{padding:22px}.steps button{padding:13px 8px}.stats div{font-size:1rem}}
+</style></head>
+<body id="top"><div class="homepage-shell page-transition">
+<header class="site-header case-header"><a class="case-back" href="/works/">← My Works</a>
+<nav class="header-navigation" aria-label="Main navigation"><a class="text-action" href="/experience/">My Experience</a><a class="text-action" href="/contact/">Contact</a></nav></header>
+<main class="case-page">
+<div class="split"><section class="case-intro">
+<p class="case-eyebrow">Producthon · Mobile UI/UX</p>
+<h1>Statusly</h1>
+<p class="case-deck">“Does this apply to me? What do I do next?”</p>
+<p>For an international student planning a trip home, a reminder about a travel signature leaves a few questions open. When should I start? Did I already send the request? Am I waiting for the school, or is the school waiting for me?</p>
+<p>I designed Statusly’s mobile interface to put those answers alongside the deadline.</p>
+</section>
+<div class="stage"><img src="status-46.png" alt="Suggestions and upcoming tasks in Statusly"><img src="status-549.png" alt="Travel signature task expanded into a timeline"></div></div>
+<dl class="case-facts"><div><dt>My role</dt><dd>UI/UX designer<br>Information architecture, wireframes and interface design</dd></div><div><dt>Team</dt><dd>Sissi Zhao · Product management<br>Bella Liu · Branding<br>Junyu Chen · Marketing</dd></div><div><dt>Deliverable</dt><dd>Mobile prototype<br>Milanote and Figma</dd></div></dl>
+<section class="case-section">
+<p class="case-eyebrow">01 / The problem</p>
+<h2>A deadline buried in an inbox</h2>
+<p>Our team interviewed eight international students. They pieced together information from university emails, government websites, friends and online forums. A student could find several answers to the same question and still be unsure which one applied to their situation.</p>
+<div class="stats"><div><strong>6 of 8</strong>had missed or nearly missed an important deadline.</div><div><strong>6 of 8</strong>found searching for information on their own overwhelming.</div></div>
+<p>We considered four situations, from arriving on campus to applying for or participating in Optional Practical Training (OPT) and traveling abroad. In each case, I wanted the student to be able to leave halfway through a task and come back knowing where to pick up.</p>
+</section>
+<section class="case-section"><p class="case-eyebrow">02 / Ideation</p>
+<h2>What deserves a spot on the home screen?</h2>
+<p>Our Milanote board included a forum, a chatbot, policy news and a dashboard. One note imagined suggesting a travel signature renewal near the end of the semester. Another proposed adding required actions automatically. Those ideas raised a question for me. How would someone distinguish a timely suggestion from a commitment?</p>
+<p>In the early design, a student opened Actions and chose a topic. In the revised version, the first screen separates Suggestions from To-Dos. A student can review a recommendation before adding it, while tasks already underway show their dates and progress.</p>
+<div class="compare">
+<figure><a href="status-7-1.png" target="_blank" rel="noopener"><img src="status-7-1.png" alt="Original hand-drawn app wireframes linked with red arrows"></a><figcaption>01 / Wireframes<br>Mapping routes between screens.</figcaption></figure>
+<figure><a href="status-8-3.png" target="_blank" rel="noopener"><img src="status-8-3.png" alt="Early Actions screen with a list of topics and status labels"></a><figcaption>02 / Early prototype<br>Choose a topic to explore.</figcaption></figure>
+<figure><a href="status-46.png" target="_blank" rel="noopener"><img src="status-46.png" alt="Revised task cards with dates, days remaining and progress"></a><figcaption>03 / Revised Actions<br>See what’s due and how far along it is.</figcaption></figure>
+</div></section>
+<section class="case-section"><p class="case-eyebrow">03 / Interaction design</p>
+<h2>From a suggestion to a task</h2>
+<p>Choose a step to explore the original Figma screens. The first three show how a student adds OPT Prep. The other views show the travel timeline and the manual path for adding a task.</p>
+<div class="split demo"><div><h3>Explore the prototype</h3>
+<div class="steps">
+<button aria-pressed="true" data-frame="46" data-note="The OPT Prep suggestion explains why it appeared. Students can view documents or add it to their list.">01　Review a suggestion</button>
+<button aria-pressed="false" data-frame="149" data-note="A confirmation panel keeps the list visible while the student checks the proposed name, deadline and urgency.">02　Check the details</button>
+<button aria-pressed="false" data-frame="745" data-note="OPT Prep now appears between tax filing and passport expiration. The original suggestion is still visible, a duplicate I would remove in the next iteration.">03　See the updated list</button>
+<button aria-pressed="false" data-frame="549" data-note="Expanding the travel card reveals a timeline. Waiting for the school is a separate step, so students can see when the next move belongs to someone else.">04　Expand a travel task</button>
+<button aria-pressed="false" data-frame="285" data-note="The plus button opens a searchable set of categories for tasks students want to track themselves.">05　Add a task manually</button>
+<button aria-pressed="false" data-frame="418" data-note="Choosing I-20 &amp; SEVIS narrows the menu to specific tasks, including a travel signature request.">06　Choose a task type</button>
+</div>
+<p id="note" aria-live="polite">The OPT Prep suggestion explains why it appeared. Students can view documents or add it to their list.</p>
+<a href="status-46.png" id="zoom" target="_blank" rel="noopener">Open full screen ↗</a></div>
+<img src="status-46.png" id="frame" alt="Review a suggestion" width="440" height="1235">
+</div></section>
+<section class="case-section"><p class="case-eyebrow">04 / Visual design</p>
+<h2>Separating urgency from progress</h2>
+<p>The early blue interface used small labels to flag urgent work. In the revised layout, pink draws attention to suggestions. Peach, yellow and mint distinguish the task cards. Each card also pairs a date with a countdown and a percentage, so a student can read time remaining and work completed separately.</p>
+<div class="colors"><span style="background:#ce2988;color:white">Suggestion<br>#CE2988</span><span style="background:#f3d6b8">Travel<br>#F3D6B8</span><span style="background:#ebddab">Tax filing<br>#EBDDAB</span><span style="background:#d2ece6">Passport<br>#D2ECE6</span></div>
+<div class="split"><div><h3>Inter across the interface</h3>
+<p>I used size and weight to make a long list easier to scan. In the Suggestions panel, a 24 px Inter SemiBold heading introduces the section. An 18 px Bold title names the recommendation, with 13 px Medium text explaining why it appeared.</p>
+<p>The background fades from blush (#F7D0D1) to off-white (#F7F8F6). That leaves the strongest color at the top, where new suggestions appear.</p></div>
+<div class="sample"><img src="status-type.png" alt="Detail of the original Inter typography in the Suggestions panel"></div></div>
+</section>
+<section class="case-section case-reflection"><p class="case-eyebrow">05 / Reflection</p><h2>Can a student tell when to wait?</h2>
+<p>The travel timeline changed how I thought about progress. A student can finish everything on their side and still be waiting for a response. A percentage alone can’t explain that.</p>
+<p>In a usability test, I’d show someone a submitted request and ask what they would do next. I’d watch for duplicate submissions and check whether the smaller countdown labels are legible on a phone. I’d also test whether students can tell a suggested date from a verified deadline.</p>
+<p>These screens are a design prototype. Dates and policy examples are illustrative. The interviews informed the concept, and its effect on missed deadlines remains untested.</p></section>
+<footer class="case-footer"><a href="/works/" class="case-back">← My Works</a><a href="#top" class="case-back">Back to top ↑</a></footer>
+</main></div>
+<script>
+const steps=document.querySelectorAll('.steps button');
+for(const button of steps)button.addEventListener('click',()=>{
+ for(const other of steps) other.setAttribute('aria-pressed',String(other===button));
+ const path='status-'+button.dataset.frame+'.png';
+ const frame=document.getElementById('frame');
+ frame.src=path;
+ frame.alt=button.textContent.slice(3);
+ document.getElementById('zoom').href=path;
+ document.getElementById('note').textContent=button.dataset.note;
+});
+</script></body></html>
